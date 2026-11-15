@@ -23,6 +23,105 @@
       "needs_review": false
     },
     {
+      "id": "23e48c4f5931",
+      "date": "2026-12-15",
+      "jurisdiction_id": "uk",
+      "title_en": "ESG reporting for accountants: A UK guide to standards, frameworks, and advisory | Xero UK",
+      "title_zh": "英國ISSA(UK)5000永續確信準則將於2026年12月15日生效",
+      "summary_zh": "財務報導委員會(FRC)發布之ISSA(UK)5000適用於2026年12月15日後開始之期間，建立類似財務查核之永續資訊確信框架，並設立臨時從業人員登記制度。",
+      "url": "https://www.xero.com/uk/accountant-bookkeeper-guides/esg-reporting",
+      "impact": "info",
+      "needs_review": false
+    },
+    {
+      "id": "0e97f7d40607",
+      "date": "2026-11-15",
+      "jurisdiction_id": "issb",
+      "title_en": "IFAC: Saudi Companies Make Progress in Sustainability Disclosure",
+      "title_zh": "IFAC報告：沙烏地阿拉伯企業永續揭露進展領先",
+      "summary_zh": "國際會計師聯合會(IFAC)研究指出，沙烏地阿拉伯企業在採用ISSB等永續揭露標準方面進展領先受調查經濟體。",
+      "url": "https://maaal.com/en/news/details/ifac-saudi-companies-mak",
+      "impact": "info",
+      "needs_review": false
+    },
+    {
+      "id": "70eb4a41fdb2",
+      "date": "2026-11-15",
+      "jurisdiction_id": "korea",
+      "title_en": "Korea Credit Information Services Joins PCAF Engagement Group to Strengthen Korea’s Approach to Emissions Measurement",
+      "title_zh": "韓國信用資訊服務公司加入PCAF強化排放量測",
+      "summary_zh": "韓國信用資訊服務公司(KCIS)加入PCAF參與團體，背景為韓國永續準則委員會(KSSB)已於2026年2月發布最終永續揭露準則，金融服務委員會(FSC)亦於7月宣布將分階段強制實施永續揭露。",
+      "url": "https://carbonaccountingfinancials.com/en/newsitem/korea-credit-information-services-joins-pcaf-engagement-group-to-strengthen-korea-s-approach-to-emissions-measurement",
+      "impact": "status_change",
+      "needs_review": true
+    },
+    {
+      "id": "20c3f81f7a5b",
+      "date": "2026-11-15",
+      "jurisdiction_id": "australia",
+      "title_en": "ASIC’s verdict on Australia’s first mandated sustainability reports under the CRFD - Corrs Chambers Westgarth",
+      "title_zh": "ASIC發布首批澳洲強制永續報告審查結果",
+      "summary_zh": "澳洲證券與投資委員會(ASIC)針對第一批依AASB S2強制揭露氣候相關財務資訊的集團一企業，發布審查報告並提供各核心要素之指引。",
+      "url": "https://www.corrs.com.au/insights/asics-verdict-on-australias-first-mandated-sustainability-reports-under-the-crfd",
+      "impact": "info",
+      "needs_review": false
+    },
+    {
+      "id": "e130ada74081",
+      "date": "2026-11-15",
+      "jurisdiction_id": "us",
+      "title_en": "California’s Scope 1 and Scope 2 Emissions Reporting Requirements",
+      "title_zh": "第九巡迴上訴法院裁定加州氣候揭露法律效力",
+      "summary_zh": "法院維持SB253第一、二範疇溫室氣體揭露要求生效，但認定SB261的氣候相關財務風險預測性揭露要求涉及規範性判斷而受質疑。",
+      "url": "https://natlawreview.com/article/ninth-circuit-upholds-californias-scope-1-and-scope-2-emissions-reporting",
+      "impact": "status_change",
+      "needs_review": true
+    },
+    {
+      "id": "c3e0d9cb869d",
+      "date": "2026-11-15",
+      "jurisdiction_id": "us",
+      "title_en": "Ninth Circuit rules on California climate disclosure laws | Nixon Peabody Environmental Alert | Nixon Peabody LLP",
+      "title_zh": "第九巡迴法院就加州氣候揭露法作出裁決",
+      "summary_zh": "法院裁定SB253(逾10億美元營收企業之範疇1-3排放揭露)可繼續適用，SB261(逾5億美元營收企業之氣候財務風險揭露)則受阻。",
+      "url": "https://www.nixonpeabody.com/insights/alerts/2026/11/13/ninth-circuit-rules-on-california-climate-disclosure-laws",
+      "impact": "status_change",
+      "needs_review": true
+    },
+    {
+      "id": "84eea501120c",
+      "date": "2026-11-15",
+      "jurisdiction_id": "us",
+      "title_en": "Appeals court blocks California's climate-risk disclosure law and Scope 3 emissions reporting | MLQ.ai",
+      "title_zh": "上訴法院封鎖加州氣候風險揭露法與範疇3排放揭露",
+      "summary_zh": "美國商會表示將尋求永久禁制令，第九巡迴法院此前已於2025年11月暫停SB261，同時允許SB253生效。",
+      "url": "https://mlq.ai/news/appeals-court-blocks-californias-climate-risk-disclosure-law-and-scope-3-emissions-reporting",
+      "impact": "status_change",
+      "needs_review": true
+    },
+    {
+      "id": "b1e9cd23533b",
+      "date": "2026-11-15",
+      "jurisdiction_id": "uk",
+      "title_en": "FCA adopts UK SRS on comply or explain basis | George Yannakoudakis MBA posted on the topic | LinkedIn",
+      "title_zh": "FCA以「遵循或說明」基礎採用英國永續報告準則(UK SRS)",
+      "summary_zh": "英國金融行為監理局(FCA)正式以comply-or-explain方式採用UK SRS，商業貿易部(DBT)亦確認由FRC管理之永續確信從業人員自願登記制度。",
+      "url": "https://www.linkedin.com/posts/lgy_reported-october-activity-7520430917660778496-8GVV",
+      "impact": "status_change",
+      "needs_review": true
+    },
+    {
+      "id": "f1b5a243e06f",
+      "date": "2026-11-15",
+      "jurisdiction_id": "brazil",
+      "title_en": "Brazil Reconsiders Mandatory Sustainability Reporting Just Months After Switch to Voluntary - ESG Today",
+      "title_zh": "巴西CVM考慮重新強制永續報告，僅數月前才改為自願制",
+      "summary_zh": "巴西證券管理機構CVM於2026年5月將原本與ISSB(IFRS S1/S2)接軌之強制永續揭露規定改為自願制後，近期展開新的諮詢，考慮重新恢復強制規定。",
+      "url": "https://www.esgtoday.com/brazil-reconsiders-mandatory-sustainability-reporting-just-months-after-scrapping-requirement",
+      "impact": "status_change",
+      "needs_review": true
+    },
+    {
       "id": "572d9f38d297",
       "date": "2026-11-10",
       "jurisdiction_id": "eu",
@@ -373,6 +472,17 @@
       "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/latam/insights/doing-business-latam/documents/ey-doing-business-latam-2026-2027.pdf",
       "impact": "info",
       "needs_review": false
+    },
+    {
+      "id": "8d2f7ef41bad",
+      "date": "2026-10-12",
+      "jurisdiction_id": "us",
+      "title_en": "EPA Extends 2026 GHG Emissions Reporting Deadline",
+      "title_zh": "美國EPA延長2026年溫室氣體排放申報期限；加州OAL核准SB253初步法規",
+      "summary_zh": "加州行政法辦公室(OAL)於2026年10月12日核准CARB實施SB253之初步法規，並就SB261提供基本要求，惟SB261因訴訟仍處於禁制狀態。",
+      "url": "https://natlawreview.com/article/states-continue-expand-ghg-reporting-epa-delays-federal-requirements-again",
+      "impact": "status_change",
+      "needs_review": true
     },
     {
       "id": "e1d977fd4115",
