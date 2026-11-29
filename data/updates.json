@@ -12,6 +12,28 @@
       "needs_review": true
     },
     {
+      "id": "5d6273de20bb",
+      "date": "2027-01-01",
+      "jurisdiction_id": "uk",
+      "title_en": "FCA UK sustainability reporting standards for 2027",
+      "title_zh": "英國FCA UK SRS規則將於2027年1月1日生效",
+      "summary_zh": "FCA新制定的UK SRS規則將適用於2027年1月1日後開始的會計年度之相關上市公司。",
+      "url": "https://www.facebook.com/DFINSolutions/posts/uk-srs-is-coming-the-time-to-prepare-is-nowthe-fcas-new-uk-srs-rules-will-apply-/1608632897974926",
+      "impact": "info",
+      "needs_review": false
+    },
+    {
+      "id": "ce41a9bcfa58",
+      "date": "2027-01-01",
+      "jurisdiction_id": "uk",
+      "title_en": "UK SRS: from final standards to your first report",
+      "title_zh": "英國UK SRS準則定案，首份報告涵蓋2027年會計年度",
+      "summary_zh": "UK SRS準則已正式定案，首份依UK SRS揭露之報告將涵蓋自2027年1月1日起之會計年度。",
+      "url": "https://www.sustaingrc.com/uk-srs-guide",
+      "impact": "info",
+      "needs_review": false
+    },
+    {
       "id": "5cdf2391902e",
       "date": "2026-12-15",
       "jurisdiction_id": "issb",
@@ -30,6 +52,149 @@
       "title_zh": "英國ISSA(UK)5000永續確信準則將於2026年12月15日生效",
       "summary_zh": "財務報導委員會(FRC)發布之ISSA(UK)5000適用於2026年12月15日後開始之期間，建立類似財務查核之永續資訊確信框架，並設立臨時從業人員登記制度。",
       "url": "https://www.xero.com/uk/accountant-bookkeeper-guides/esg-reporting",
+      "impact": "info",
+      "needs_review": false
+    },
+    {
+      "id": "d0828fc01057",
+      "date": "2026-12-15",
+      "jurisdiction_id": "issb",
+      "title_en": "ISSA 5000 | 3PS Advisory LLP",
+      "title_zh": "ISSA 5000永續確信準則即將於2026年12月15日生效",
+      "summary_zh": "IAASB發布的國際永續確信準則ISSA 5000將於2026年12月15日起對相關永續確信委任案生效，為企業與確信機構建立統一的確信架構。",
+      "url": "https://www.linkedin.com/posts/3ps-advisory-llp_issa-5000-activity-7526889280317775872-TFlt",
+      "impact": "info",
+      "needs_review": false
+    },
+    {
+      "id": "fae845fd7c0e",
+      "date": "2026-11-29",
+      "jurisdiction_id": "issb",
+      "title_en": "Corporate Sustainability Disclosure: 2027 Requirements Explained | Environment+Energy Leader",
+      "title_zh": "ISSB準則已成為全球45個轄區採用的永續揭露基準",
+      "summary_zh": "IFRS基金會表示截至2026年8月，已有逾45個轄區採用ISSB準則（IFRS S1/S2），其中18個轄區的企業將於2027年開始依該準則出具報告。",
+      "url": "https://www.environmentenergyleader.com/articles/45596-corporate-sustainability-disclosure-explained",
+      "impact": "info",
+      "needs_review": false
+    },
+    {
+      "id": "f5ab48f3c81a",
+      "date": "2026-11-29",
+      "jurisdiction_id": "japan",
+      "title_en": "Japan SSBJ Standards: Requirements, Reporting and Business Impact | Seedling",
+      "title_zh": "日本SSBJ確信要求初期採有限確信並限定揭露範圍",
+      "summary_zh": "SSBJ準則的確信規定前兩年採有限確信，僅涵蓋範圍一、二排放、治理與風險管理資訊，第三年起可能依國際進展擴大範圍。",
+      "url": "https://www.seedling.earth/en-us/post/japan-ssbj-standards-requirements-reporting-and-business-impact",
+      "impact": "info",
+      "needs_review": false
+    },
+    {
+      "id": "71a2da856ffe",
+      "date": "2026-11-29",
+      "jurisdiction_id": "australia",
+      "title_en": "The next phase of Australian climate reporting",
+      "title_zh": "澳洲ASIC就AASB S2轉型計畫與目標揭露提出觀察意見",
+      "summary_zh": "ASIC指出AASB S2下的氣候目標定義涵蓋依法律或法規設定之時程，包括安全機制排放目標，並對跨國集團澳洲子公司之目標設定提出觀察。",
+      "url": "https://iasplus.com/api/v1/client/publications/101080/document",
+      "impact": "info",
+      "needs_review": false
+    },
+    {
+      "id": "7e80df9ece9d",
+      "date": "2026-11-29",
+      "jurisdiction_id": "australia",
+      "title_en": "Australia’s first climate disclosures show what the next wave of reporters can learn | Finance | The Fifth Estate",
+      "title_zh": "澳洲首波氣候揭露顯示碳權資訊揭露仍待加強",
+      "summary_zh": "分析指出AASB S2要求揭露企業所用每筆碳權的完整屬性，包括地點、驗證標準、永久性等，單一抵換數字已不足以滿足揭露要求。",
+      "url": "https://thefifthestate.com.au/business/finance/australias-first-climate-disclosures-show-what-the-next-wave-of-reporters-can-learn",
+      "impact": "info",
+      "needs_review": false
+    },
+    {
+      "id": "a1a6d7ac310f",
+      "date": "2026-11-29",
+      "jurisdiction_id": "australia",
+      "title_en": "Clarity in corporate reporting - October-November 2026 | Deloitte Australia",
+      "title_zh": "Deloitte澳洲發布AASB S2氣候揭露最新觀察報告",
+      "summary_zh": "Deloitte最新Clarity報告深入分析AASB S2下氣候相關風險與機會之財務影響揭露要求，提供產業實務觀察。",
+      "url": "https://www.deloitte.com/au/en/services/audit-assurance/analysis/clarity-corporate-reporting-october-november-2026.html",
+      "impact": "info",
+      "needs_review": false
+    },
+    {
+      "id": "fb9019f8ffd9",
+      "date": "2026-11-29",
+      "jurisdiction_id": "eu",
+      "title_en": "CSRD and the simplified ESRS: what U.S. companies need to know",
+      "title_zh": "歐盟CSRD簡化版ESRS與Omnibus I自2026年3月起生效",
+      "summary_zh": "歐盟CSRD要求適用ESRS之大型企業揭露並經第三方確信，Omnibus I自2026年3月起生效，大幅縮減適用公司範圍。",
+      "url": "https://blog.thinkparallax.com/csrd-and-the-simplified-esrs-what-u.s.-companies-need-to-know",
+      "impact": "status_change",
+      "needs_review": true
+    },
+    {
+      "id": "92ce740304d3",
+      "date": "2026-11-29",
+      "jurisdiction_id": "us",
+      "title_en": "CA Climate Disclosure Laws Ruling: SB 253 & 261 | CCUL",
+      "title_zh": "美國加州SB253與SB261氣候揭露門檻重點整理",
+      "summary_zh": "SB253適用年營收逾10億美元、SB261適用逾5億美元之企業，涵蓋信用合作社等，門檻以年營收計算。",
+      "url": "https://www.californiascreditunions.org/compliance-corner/ca-climate-disclosure-laws-ruling-sb-253-261",
+      "impact": "info",
+      "needs_review": false
+    },
+    {
+      "id": "3cf385ccc2de",
+      "date": "2026-11-29",
+      "jurisdiction_id": "us",
+      "title_en": "California SB 253 and SB 261: What Businesses Need to Know - Persefoni",
+      "title_zh": "加州SB253與SB261揭露要求及CARB角色說明",
+      "summary_zh": "文章說明SB261適用年營收逾5億美元企業，CARB須委託氣候報告機構，每兩年檢視企業揭露品質並分析系統性氣候風險。",
+      "url": "https://www.persefoni.com/blog/california-sb253-sb261?ref=insight.zerocircle.eco",
+      "impact": "info",
+      "needs_review": false
+    },
+    {
+      "id": "9698b003ee8f",
+      "date": "2026-11-29",
+      "jurisdiction_id": "us",
+      "title_en": "California Climate Disclosure Update: Ninth Circuit Ruling on SB 253 and SB 261",
+      "title_zh": "第九巡迴法院維持加州SB253範圍一、二排放揭露要求",
+      "summary_zh": "法院裁定SB253的範圍一、二排放揭露義務持續有效，申報截止日為2026年11月10日。",
+      "url": "https://www.iss-stoxx.com/insights/articles/california-climate-disclosure-update-ninth-circuit-ruling-on-sb-253-and-sb-261",
+      "impact": "status_change",
+      "needs_review": true
+    },
+    {
+      "id": "590747042b25",
+      "date": "2026-11-29",
+      "jurisdiction_id": "us",
+      "title_en": "California Climate Disclosure: Court Ruling on SB 253 and SB 261",
+      "title_zh": "第九巡迴法院認定加州SB253範圍三與SB261揭露恐違憲",
+      "summary_zh": "法院維持SB253範圍一、二排放揭露，但認定範圍三排放及SB261之揭露要求可能違反憲法言論自由保障。",
+      "url": "https://reporting.academy/en/pages/california-climate-disclosure-ninth-circuit-sb253-sb261",
+      "impact": "status_change",
+      "needs_review": true
+    },
+    {
+      "id": "524eafd08dc8",
+      "date": "2026-11-29",
+      "jurisdiction_id": "canada",
+      "title_en": "CSSB Exposure Draft – Nature-related Disclosures",
+      "title_zh": "加拿大CSSB發布自然相關揭露徵求意見稿",
+      "summary_zh": "CSSB在CSDS1與CSDS2氣候揭露準則基礎上，發布自然相關揭露實務聲明草案供企業參考，現行CSDS仍屬自願性質。",
+      "url": "https://www.frascanada.ca/en/sustainability/documents/cssb-ed-nature-related-disclosures-wraparound",
+      "impact": "info",
+      "needs_review": false
+    },
+    {
+      "id": "4842c1624fc1",
+      "date": "2026-11-29",
+      "jurisdiction_id": "singapore",
+      "title_en": "Singapore Business Federation on Facebook: \"SBF has called for a three-year “timing of reporting relief” that allows companies to issue climate-…\"",
+      "title_zh": "新加坡商界聯合會提出永續揭露三年緩衝期建議",
+      "summary_zh": "SBF回應ACRA於2026年7月展開之準則草案諮詢，提出三年「報告時程寬限」等建議，反映逾40家上市與大型非上市公司意見。",
+      "url": "https://www.facebook.com/singaporebusinessfederation/posts/sbf-has-called-for-a-three-year-timing-of-reporting-relief-that-allows-companies/1668532675285539",
       "impact": "info",
       "needs_review": false
     },
@@ -210,6 +375,28 @@
       "needs_review": true
     },
     {
+      "id": "ead43380a525",
+      "date": "2026-11-13",
+      "jurisdiction_id": "japan",
+      "title_en": "The APAC In-House Brief: Issue 27 (Week of 18 November 2026)",
+      "title_zh": "日本金融廳發布SSBJ永續揭露與確信強制適用草案",
+      "summary_zh": "日本FSA於2026年11月13日公布命令草案，要求東證Prime市場最大型上市公司自2027年4月1日起依SSBJ準則揭露並接受確信，意見徵詢至12月13日截止。",
+      "url": "https://www.inhouseapac.com/newsletter/the-apac-in-house-brief-issue-27-week-of-18-november-2026",
+      "impact": "status_change",
+      "needs_review": true
+    },
+    {
+      "id": "646c3def2830",
+      "date": "2026-11-13",
+      "jurisdiction_id": "japan",
+      "title_en": "Japan Drafts Its Rules for Mandatory Sustainability Assurance: Registered Assurance Providers, a Phased Timetable and What Qatar Can Learn - ESG Qatar 2026",
+      "title_zh": "日本SSBJ強制確信草案：分階段時程與登記確信機構",
+      "summary_zh": "日本FSA公布的草案要求大型Prime市場公司採用SSBJ準則並由登記確信機構進行確信，確信自2027年4月起依公司規模分階段上路，意見徵詢至2026年12月13日。",
+      "url": "https://esgqatar2026.com/blog/japan-fsa-draft-sustainability-assurance-rules-ssbj",
+      "impact": "status_change",
+      "needs_review": true
+    },
+    {
       "id": "572d9f38d297",
       "date": "2026-11-10",
       "jurisdiction_id": "eu",
@@ -382,6 +569,17 @@
       "title_zh": "巴西CVM釐清ISSB相關揭露適用範圍",
       "summary_zh": "巴西CVM發布2026年第2號公告函，說明凡報告聲稱「符合」、「依據」或「參考」CBPS或ISSB準則者，均須完整遵循第193號決議之揭露要求；採用GRI準則之報告則不受此規範，CVM將逐案認定。",
       "url": "https://www.terrascope.com/blog/brazil-climate-disclosure-rules",
+      "impact": "status_change",
+      "needs_review": true
+    },
+    {
+      "id": "ee4779a55935",
+      "date": "2026-10-25",
+      "jurisdiction_id": "singapore",
+      "title_en": "Singapore's top listed firms face climate data gaps a year into mandatory reporting | News | Eco-Business | Asia Pacific",
+      "title_zh": "新加坡上市公司氣候揭露首年出現資料缺口，ACRA擬修訂時程",
+      "summary_zh": "ACRA提議要求上市公司自2028財年起完全遵循氣候揭露準則並與財報一同發布永續報告，獨立查核則延後一年實施，公眾諮詢已於10月25日結束。",
+      "url": "https://www.eco-business.com/news/singapores-top-listed-firms-face-climate-data-gaps-a-year-into-mandatory-reporting",
       "impact": "status_change",
       "needs_review": true
     },
@@ -727,6 +925,17 @@
       "needs_review": false
     },
     {
+      "id": "bab36cbe648e",
+      "date": "2026-09-30",
+      "jurisdiction_id": "uk",
+      "title_en": "FCA puts UK SRS into Listing Rules on comply-or-explain basis",
+      "title_zh": "英國FCA將UK SRS納入上市規則採遵循或解釋原則",
+      "summary_zh": "FCA於2026年9月30日發布政策聲明，要求上市實體依遵循或解釋原則採用UK SRS S1與S2，最終準則已公布並開放意見。",
+      "url": "https://www.taxxa.ai/news/2026/11/20/fca-puts-uk-srs-into-listing-rules-on-comply-or-explain-basis",
+      "impact": "status_change",
+      "needs_review": true
+    },
+    {
       "id": "9cec97f53e8f",
       "date": "2026-09-27",
       "jurisdiction_id": "korea",
@@ -921,6 +1130,17 @@
       "title_zh": "馬來西亞證監會將強制確信規定延後一年",
       "summary_zh": "2026年9月17日，馬來西亞證券委員會(SC)將NSRF下的強制永續確信規定延後一年實施，惟部分官方文件仍顯示舊日期，企業需以最新來源為準。",
       "url": "https://fairtradeconsulting.com.my/sustainability-reporting-malaysia",
+      "impact": "status_change",
+      "needs_review": true
+    },
+    {
+      "id": "5319d7819a5d",
+      "date": "2026-09-17",
+      "jurisdiction_id": "malaysia",
+      "title_en": "Medium",
+      "title_zh": "馬來西亞NSRF永續確信時程延後",
+      "summary_zh": "報導指出馬來西亞NSRF原定確信時程因諮詢需求延後，相關確信準則將採馬來西亞會計師公會（MIA）採納之標準，消息於2026年9月17日披露。",
+      "url": "https://medium.com/@kinhowchan/malaysia-nsrf-reporting-32a9bb5e6b4d",
       "impact": "status_change",
       "needs_review": true
     },
@@ -1699,6 +1919,17 @@
       "url": "https://uksrs.org.uk/esrs",
       "impact": "status_change",
       "needs_review": false
+    },
+    {
+      "id": "a504edc44fec",
+      "date": "2026-07-03",
+      "jurisdiction_id": "eu",
+      "title_en": "What CSRD and the EU omnibus changes mean for US and UK companies | CEO Economy",
+      "title_zh": "歐盟執委會於2026年7月3日通過修訂版ESRS",
+      "summary_zh": "歐盟執委會於2026年7月3日採納經簡化的ESRS，刪減次要資料點並簡化重大性分析，適用於2027年1月1日後開始之會計年度，亦可提前於2026年適用。",
+      "url": "https://ceoeconomy.com/article/csrd-eu-omnibus-us-uk-companies",
+      "impact": "status_change",
+      "needs_review": true
     },
     {
       "id": "8805e17bbe19",
