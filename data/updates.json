@@ -89,6 +89,127 @@
       "needs_review": false
     },
     {
+      "id": "892b14f2f28e",
+      "date": "2026-12-14",
+      "jurisdiction_id": "japan",
+      "title_en": "Sustainability assurance draft leaves quality-review standard and scope wording open | Tokyo Brief",
+      "title_zh": "日本永續確信草案意見：品質管理與範圍用語仍待確定",
+      "summary_zh": "日本金融廳(FSA)秘書處提出草案意見，建議制定確信、品質管理、倫理獨立性三項準則，並以日本會計師協會翻譯之國際準則為基礎進行調整；確信範圍與判準用語仍有爭議待釐清。",
+      "url": "https://tokyobrief.com/articles/fsa-sustainability-assurance-draft-quality-review-scope-open",
+      "impact": "info",
+      "needs_review": false
+    },
+    {
+      "id": "fc4f48424b2c",
+      "date": "2026-12-14",
+      "jurisdiction_id": "korea",
+      "title_en": "Responsible business due diligence in Australia, Japan, Korea, New Zealand and Singapore (EN)",
+      "title_zh": "韓國等亞太國家永續揭露準則採行現況回顧",
+      "summary_zh": "報告指出韓國會計研究院(KAI)於2026年推動韓國永續性基準委員會(KSSB)準則，連同澳洲、紐西蘭等國陸續採行廣泛的自願性永續揭露準則。",
+      "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/11/responsible-business-due-diligence-in-australia-japan-korea-new-zealand-and-singapore_0e99b86c/73732ac4-en.pdf",
+      "impact": "info",
+      "needs_review": false
+    },
+    {
+      "id": "bfedfc0d416a",
+      "date": "2026-12-14",
+      "jurisdiction_id": "australia",
+      "title_en": "New Australian Reporting Pronouncements for 30 June 2026 year-end reports",
+      "title_zh": "澳洲AASB S2準則主要揭露要求說明",
+      "summary_zh": "文章整理澳洲永續準則委員會(AASB)S2對2026年6月30日年度報告企業之揭露要求，涵蓋治理、策略與風險管理等面向。",
+      "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-au/services/ifrs/documents/ey-new-australian-reporting-pronouncements-for-31-december-2026-year-end-reports.pdf",
+      "impact": "info",
+      "needs_review": false
+    },
+    {
+      "id": "2a265b9556e7",
+      "date": "2026-12-14",
+      "jurisdiction_id": "australia",
+      "title_en": "Scope 3 Reporting Is Mandatory: How to Collect the Data",
+      "title_zh": "澳洲AASB S2下Scope 3揭露強制時程與緩衝期",
+      "summary_zh": "文章說明AASB S2下各組別(Group 1-3)企業皆須揭露範疇三排放，但各組別於首年享有一年緩衝期，Group 2企業自FY28、Group 3企業自FY29起須強制揭露。",
+      "url": "https://carbonly.ai/blog/scope-3-emissions-reporting-mandatory",
+      "impact": "status_change",
+      "needs_review": true
+    },
+    {
+      "id": "c069464ce160",
+      "date": "2026-12-14",
+      "jurisdiction_id": "us",
+      "title_en": "California SB 253 & SB 261: Requirements and Updates",
+      "title_zh": "加州SB253與SB261氣候揭露法規要求整理",
+      "summary_zh": "文章說明加州SB253規範溫室氣體排放揭露、SB261規範氣候財務風險揭露，兩法將企業永續報告由自願轉為結構化法規要求。",
+      "url": "https://growlity.com/blog/california-climate-disclosure-laws-sb-253-sb-261",
+      "impact": "info",
+      "needs_review": false
+    },
+    {
+      "id": "eba44775a09e",
+      "date": "2026-12-14",
+      "jurisdiction_id": "us",
+      "title_en": "Ninth Circuit Ruling on SB 253 and SB 261: Scope 1 and 2 Proceed, Scope 3 and SB 261 Likely Unconstitutional | Blog | ASUENE | The Enterprise AI Sustainability Platform",
+      "title_zh": "第九巡迴法院裁定：SB253範疇1、2可執行，範疇3與SB261違憲可能性高",
+      "summary_zh": "美國第九巡迴上訴法院裁定加州SB253之範疇1、2排放揭露屬商業言論可強制執行，但範疇3排放及SB261氣候風險揭露可能違憲，後續須待訴訟與CARB規則制定釐清。",
+      "url": "https://asuene.com/us/blog/ninth-circuit-ruling-on-sb-253-and-sb-261-scope-1-and-2-proceed-scope-3-and-sb-261-likely-unconstitutional",
+      "impact": "status_change",
+      "needs_review": true
+    },
+    {
+      "id": "b927900a2994",
+      "date": "2026-12-14",
+      "jurisdiction_id": "us",
+      "title_en": "Ninth Circuit Court Updates – CARB SB 253/261 - All4Inc",
+      "title_zh": "CARB SB253/261最新法院進展更新",
+      "summary_zh": "第九巡迴法院認定SB253範疇1、2揭露屬商業言論可執行，範疇3及SB261相關揭露非商業言論、可能違憲，法院先前已核准對SB261執行之禁制令。",
+      "url": "https://www.all4inc.com/4-the-record-articles/ninth-circuit-court-updates-carb-sb-253-261",
+      "impact": "status_change",
+      "needs_review": true
+    },
+    {
+      "id": "bb39244b6d6f",
+      "date": "2026-12-14",
+      "jurisdiction_id": "us",
+      "title_en": "CARB SB 253 Notice Waives Assurance for 2027 Scope 1, 2 Data",
+      "title_zh": "CARB公告：2027年範疇1、2資料暫免確信要求",
+      "summary_zh": "加州空氣資源局(CARB)公告將接受2027年度未經確信之範疇1、2排放資料，並允許無資料企業以聲明方式退出申報，範疇3及SB261揭露暫不強制執行。",
+      "url": "https://esgnews.com/carb-sb-253-enforcement-2027",
+      "impact": "status_change",
+      "needs_review": true
+    },
+    {
+      "id": "e4a68c533d20",
+      "date": "2026-12-14",
+      "jurisdiction_id": "brazil",
+      "title_en": "Keynote Address from IESBA Chair Gabriela Figueiredo Dias - CVM’s 50th Anniversary, Rio de Janeiro | Ethics Board",
+      "title_zh": "IESBA主席於CVM五十週年演說肯定巴西ISSB準則採行歷程",
+      "summary_zh": "國際會計師職業道德準則委員會(IESBA)主席於CVM五十週年演講指出，巴西是最早將ISSB準則納入監理框架的轄區之一，最初採強制適用，其後轉為自願性「報告或說明」模式。",
+      "url": "https://www.ethicsboard.org/news-events/2026-12/keynote-address-iesba-chair-gabriela-figueiredo-dias-cvm-s-50th-anniversary-rio-de-janeiro",
+      "impact": "status_change",
+      "needs_review": true
+    },
+    {
+      "id": "c0dc5a55428b",
+      "date": "2026-12-11",
+      "jurisdiction_id": "malaysia",
+      "title_en": "ACSR Defers Implementation of Reporting on ISSB Standards for Group 3 Large Non-Listed Companies - Media Releases | Securities Commission Malaysia",
+      "title_zh": "ACSR延後Group 3大型非上市公司採用ISSB準則之實施日期",
+      "summary_zh": "馬來西亞證券委員會主導之永續報告諮詢委員會(ACSR)宣布，延後要求年營收達20億令吉以上之大型非上市公司(Group 3)適用IFRS永續揭露準則(ISSB準則)之實施日期，新日期將於完成立法程序後另行公告。",
+      "url": "https://www.sc.com.my/resources/media/media-release/acsr-defers-implementation-of-reporting-on-issb-standards-for-group-3-large-non-listed-companies",
+      "impact": "status_change",
+      "needs_review": true
+    },
+    {
+      "id": "0711214b467c",
+      "date": "2026-12-11",
+      "jurisdiction_id": "malaysia",
+      "title_en": "Securities Commission Malaysia on Instagram: \"📢 The Advisory Committee on Sustainability Reporting (ACSR), chaired by the SC, has deferred the imp…\"",
+      "title_zh": "馬來西亞證券委員會再確認延後Group 3非上市公司ISSB準則適用時程",
+      "summary_zh": "馬來西亞證券委員會(SC)透過社群媒體重申，已延後年營收20億令吉以上大型非上市公司採用ISSB永續揭露準則之實施日期，待完成立法程序後公布新時程。",
+      "url": "https://www.instagram.com/p/DgyrMGtvg9-",
+      "impact": "status_change",
+      "needs_review": true
+    },
+    {
       "id": "3b8f18c693b4",
       "date": "2026-12-06",
       "jurisdiction_id": "australia",
@@ -617,6 +738,28 @@
       "needs_review": false
     },
     {
+      "id": "e69d617b76a0",
+      "date": "2026-11-01",
+      "jurisdiction_id": "canada",
+      "title_en": "Canadian Corporate Performance on GHG Emissions, Disclosures",
+      "title_zh": "加拿大企業溫室氣體揭露與CSDS準則發展報告",
+      "summary_zh": "報告指出加拿大永續揭露準則(CSDS 1、CSDS 2)發布標誌著由自願框架邁向一致化、投資人導向揭露的重要進展。",
+      "url": "https://smith.queensu.ca/centres/isf/pdfs/projects/corporate-performance.pdf",
+      "impact": "info",
+      "needs_review": false
+    },
+    {
+      "id": "ba05cfea5fe1",
+      "date": "2026-11-01",
+      "jurisdiction_id": "uk",
+      "title_en": "UK SRS S1 and S2: Final Standards, FCA Rules and Timeline",
+      "title_zh": "英國UK SRS S1、S2最終準則與FCA規則時程",
+      "summary_zh": "截至2026年11月，英國永續確信監理採FRC自願登記制，既有TCFD上市規則將於2027年1月起由新規則取代，現行公司法氣候揭露規定維持不變。",
+      "url": "https://netzerocloud.com/uk-sustainability-reporting-standards",
+      "impact": "status_change",
+      "needs_review": true
+    },
+    {
       "id": "4f37c5560e92",
       "date": "2026-10-25",
       "jurisdiction_id": "australia",
@@ -1009,6 +1152,17 @@
       "title_zh": "英國FCA將UK SRS納入上市規則採遵循或解釋原則",
       "summary_zh": "FCA於2026年9月30日發布政策聲明，要求上市實體依遵循或解釋原則採用UK SRS S1與S2，最終準則已公布並開放意見。",
       "url": "https://www.taxxa.ai/news/2026/11/20/fca-puts-uk-srs-into-listing-rules-on-comply-or-explain-basis",
+      "impact": "status_change",
+      "needs_review": true
+    },
+    {
+      "id": "99da57b5b607",
+      "date": "2026-09-30",
+      "jurisdiction_id": "uk",
+      "title_en": "ESG Reporting Examples",
+      "title_zh": "英國FCA發布PS26/19最終規則，要求上市公司採用UK SRS",
+      "summary_zh": "FCA於2026年9月30日發布最終規則PS26/19，要求特定上市類別(6、14、15、16、22)發行人依基於ISSB IFRS S1/S2之UK SRS S1、S2進行揭露，自2027年起適用。",
+      "url": "https://gaiacompany.io/esg-reporting-examples",
       "impact": "status_change",
       "needs_review": true
     },
@@ -2031,6 +2185,17 @@
       "needs_review": true
     },
     {
+      "id": "a4f3e8d7454f",
+      "date": "2026-07-03",
+      "jurisdiction_id": "eu",
+      "title_en": "VSME is now the VS: what changed - SustainLab",
+      "title_zh": "VSME轉型為VS標準：歐盟簡化永續揭露時間軸",
+      "summary_zh": "歐盟執委會於2026年7月3日通過授權法案，同步採納修正版ESRS與將VSME更名為VS之簡化自願性永續揭露標準，呼應Omnibus I對CSRD範圍之限縮。",
+      "url": "https://sustainlab.co/insights/vsme-is-now-vs",
+      "impact": "status_change",
+      "needs_review": true
+    },
+    {
       "id": "8805e17bbe19",
       "date": "2026-07-01",
       "jurisdiction_id": "korea",
@@ -2251,6 +2416,17 @@
       "needs_review": false
     },
     {
+      "id": "3ff70eb6f093",
+      "date": "2026-04-08",
+      "jurisdiction_id": "japan",
+      "title_en": "Japan: GX-ETS, JCM with India and SSBJ – VPA India",
+      "title_zh": "日本SSBJ準則分階段強制適用時程確認",
+      "summary_zh": "日本主板上市且市值達3兆日圓以上企業須自2027年3月會計年度起適用SSBJ準則，1-3兆日圓企業自2028年3月、5000億-1兆日圓企業自2029年3月適用，並於各階段開始一年後須取得確信。",
+      "url": "https://www.decarbonisation.expert/international/asia-pacific/japan",
+      "impact": "info",
+      "needs_review": false
+    },
+    {
       "id": "seed-006",
       "date": "2026-03-11",
       "jurisdiction_id": "us",
@@ -2313,6 +2489,28 @@
       "title_zh": "歐盟Omnibus確定CSRD確信仍維持有限保證",
       "summary_zh": "文章指出歐盟Omnibus改革後，CSRD之確信要求仍維持「有限保證」標準，原規劃日後升級為「合理保證」之安排已被撤回。",
       "url": "https://www.seedling.earth/en-us/post/eu-omnibus-directive-2026",
+      "impact": "status_change",
+      "needs_review": true
+    },
+    {
+      "id": "84493332c509",
+      "date": "2026-02-26",
+      "jurisdiction_id": "eu",
+      "title_en": "CSRD and the Omnibus: Who Must Report and When — The ESG Institute",
+      "title_zh": "CSRD與Omnibus指令修正後申報範圍與準則變動整理",
+      "summary_zh": "文章比較Omnibus指令(EU 2026/470)施行前後CSRD規定，修正後ESRS強制資料點大幅刪減超過60%，且取消產業別準則，確信要求維持有限確信。",
+      "url": "https://www.the-esg-institute.org/csrd",
+      "impact": "status_change",
+      "needs_review": true
+    },
+    {
+      "id": "996ae30c5d1f",
+      "date": "2026-02-26",
+      "jurisdiction_id": "eu",
+      "title_en": "EU CSRD and ESRS reporting support – VPA India",
+      "title_zh": "Omnibus I指令生效，CSRD適用範圍限縮",
+      "summary_zh": "Omnibus I指令於2026年2月26日公布、同年3月18日生效，將CSRD適用門檻提高至員工逾1000人且營收逾4.5億歐元之企業，各會員國須於2027年3月19日前完成國內立法。",
+      "url": "https://www.decarbonisation.expert/international/europe-uk/csrd-esrs",
       "impact": "status_change",
       "needs_review": true
     },
@@ -2810,6 +3008,17 @@
       "url": "https://www.linkedin.com/posts/arina-kok-67301014_bmcc-snetwork-brief-on-ey-cpa-state-of-climate-activity-7527653060576247808-KyRV",
       "impact": "info",
       "needs_review": false
+    },
+    {
+      "id": "53a9f76442c5",
+      "date": "2023-10-20",
+      "jurisdiction_id": "brazil",
+      "title_en": "Sustainability Assurance Brazil: Budget Guide 2026",
+      "title_zh": "巴西CVM第193號決議：ISSB準則自2026年起強制適用",
+      "summary_zh": "巴西證券交易委員會(CVM)於2023年10月20日發布第193號決議，要求上市公司依ISSB之IFRS S1、S2進行永續財務揭露，2024、2025年為自願適用，自2026年1月1日起之會計年度起正式強制適用。",
+      "url": "https://globaladvisoryexperts.com/news/sustainability-assurance-brazil-cost-and-budget-guide",
+      "impact": "status_change",
+      "needs_review": true
     },
     {
       "id": "aa01a10649ee",
